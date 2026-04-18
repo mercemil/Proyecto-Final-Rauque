@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel= "stylesheet" href="./css/formulas.css">
+    <title>Proyecto final - Rauque</title>
+</head>
+<body>
+
+ <header>
+        <div class="header-contenedor">
+            <img src="./imagenes/chimu_cient2.png" alt="chimu científico" class="img_portada">
+            <div>
+                
+                <h1>El laboratorio de Chimu</h1>
+            
+                <nav>
+                    <ul>
+                        <li> <a href="index.html" class="boton-nav">Inicio</a> </li>
+                        <li> <a href="etiquetas.html" class="boton-nav">Etiquetando frascos</a> </li>
+                    </ul>
+                </nav>
+
+            </div>
+        </div>
+       
+        
+    </header>
+
+    <main>
+
+        <div id="intro">
+            <p>Con un click seleccionás el elemento, si te quivocás podés eliminarlo con el botón "borrar". Cuando estés segura/o de tu elección confirmá con el botón. Tenés tres posibilidades para acertar. Exitos!</p>
+
+            <button id="inicio">A jugar!!</button>
+            <div id="puntaje"></div>
+        </div>
+
+        <div id="juego" class="oculto"> 
+            
+            <div id="enunciado"></div>
+
+            <div id="seleccionados"></div>
+
+            <div id="botones" class="oculto">
+
+                <button id="borrar">borrar</button>
+
+                <button id="confirmar">Confirmar Selección</button>
+            </div>
+                            
+            <div id="resultado" class="oculto"></div>
+
+            <div id="reiniciar" class="oculto">
+                <button>Reiniciar Juego</button>
+            </div>
+
+        </div>
+
+        
+        <div id="contenedor-tp">
+            <div  id="tabla-periodica" class="oculto">
+                <button class="elementos btn3" value="H">H</button> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div><div></div> <div></div> <div></div> <div></div> <button class="elementos btn1" value="He">He</button>
+                
+                <button class="elementos btn8" value="Li">Li</button> <button class="elementos btn7" value="Be">Be</button> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <button class="elementos btn4" value="B">B</button> <button class="elementos btn3" value="C">C</button> <button class="elementos btn3" value="N">N</button> <button class="elementos btn3" value="O">O</button> <button class="elementos btn2" value="F">F</button> <button class="elementos btn1" value="Ne">Ne</button>
+                
+                <button class="elementos btn8" value="Na">Na</button> <button class="elementos btn7" value="Mg">Mg</button> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <div></div> <button class="elementos btn5" value="Al">Al</button> <button class="elementos btn4" value="Si">Si</button> <button class="elementos btn3" value="P">P</button> <button class="elementos btn3" value="S">S</button> <button class="elementos btn2" value="Cl">Cl</button> <button class="elementos btn1" value="Ar">Ar</button>
+
+                <button class="elementos btn8" value="K">K</button> <button class="elementos btn7" value="Ca">Ca</button> <button class="elementos btn6" value="Sc">Sc</button> <button class="elementos btn6" value="Ti">Ti</button> <button class="elementos btn6" value="V">V</button> <button class="elementos btn6" value="Cr">Cr</button> <button class="elementos btn6" value="Mn">Mn</button> <button class="elementos btn6" value="Fe">Fe</button> <button class="elementos btn6" value="Co">Co</button> <button class="elementos btn6" value="Ni">Ni</button> <button class="elementos btn6" value="Cu">Cu</button> <button class="elementos btn6" value="Zn">Zn</button> <button class="elementos btn5" value="Ga">Ga</button> <button class="elementos btn4" value="Ge">Ge</button> <button class="elementos btn4" value="As">As</button> <button class="elementos btn3" value="Se">Se</button> <button class="elementos btn2" value="Br">Br</button> <button class="elementos btn1" value="Kr">Kr</button>
+
+                <button class="elementos btn8" value="Rb">Rb</button> <button class="elementos btn7" value="Sr">Sr</button> <button class="elementos btn6" value="Y">Y</button> <button class="elementos btn6" value="Zr">Zr</button> <button class="elementos btn6" value="Nb">Nb</button> <button class="elementos btn6" value="Mo">Mo</button> <button class="elementos btn6" value="Tc">Tc</button> <button class="elementos btn6" value="Ru">Ru</button> <button class="elementos btn6" value="Rh">Rh</button> <button class="elementos btn6" value="Pd">Pd</button> <button class="elementos btn6" value="Ag">Ag</button> <button class="elementos btn6" value="Cd">Cd</button> <button class="elementos btn5" value="In">In</button> <button class="elementos btn5" value="Sn">Sn</button> <button class="elementos btn4" value="Sb">Sb</button> <button class="elementos btn4" value="Te">Te</button> <button class="elementos btn2" value="I">I</button> <button class="elementos btn1" value="Xe">Xe</button>
+
+                <button class="elementos btn8" value="Cs">Cs</button> <button class="elementos btn7" value="Ba">Ba</button> <button class="elementos btn6" value="Lu">Lu</button> <button class="elementos btn6" value="Hf">Hf</button> <button class="elementos btn6" value="Ta">Ta</button> <button class="elementos btn6" value="W">W</button> <button class="elementos btn6" value="Re">Re</button> <button class="elementos btn6" value="Os">Os</button> <button class="elementos btn6" value="Ir">Ir</button> <button class="elementos btn6" value="Pt">Pt</button> <button class="elementos btn6" value="Au">Au</button> <button class="elementos btn6" value="Hg">Hg</button> <button class="elementos btn5" value="Tl">Tl</button> <button class="elementos btn5" value="Pb">Pb</button> <button class="elementos btn5" value="Bi">Bi</button> <button class="elementos btn4" value="Po">Po</button> <button class="elementos btn2" value="At">At</button> <button class="elementos btn1" value="Rn">Rn</button>
+
+                <button class="elementos btn8" value="Fr">Fr</button> <button class="elementos btn7" value="Ra">Ra</button> <button class="elementos btn6" value="Lr">Lr</button> <button class="elementos btn6" value="Rf">Rf</button> <button class="elementos btn6" value="Db">Db</button> <button class="elementos btn6" value="Sg">Sg</button> <button class="elementos btn6" value="Bh">Bh</button> <button class="elementos btn6" value="Hs">Hs</button> <button class="elementos btn6" value="Mt">Mt</button> <button class="elementos btn6" value="Ds">Ds</button> <button class="elementos btn6" value="Rg">Rg</button> <button class="elementos btn6" value="Cn">Cn</button> <button class="elementos btn5" value="Nh">Nh</button> <button class="elementos btn5" value="Fl">Fl</button> <button class="elementos btn5" value="Mc">Mc</button> <button class="elementos btn5" value="Lv">Lv</button> <button class="elementos btn2" value="Ts">Ts</button> <button class="elementos btn1" value="Og">Og</button>
+
+                <div></div> <div></div> <button class="elementos btn9" value="La">La</button><button class="elementos btn9" value="Ce">Ce</button> <button class="elementos btn9" value="Pr">Pr</button> <button class="elementos btn9" value="Nd">Nd</button> <button class="elementos btn9" value="Pm">Pm</button> <button class="elementos btn9" value="Sm">Sm</button> <button class="elementos btn9" value="Eu">Eu</button> <button class="elementos btn9" value="Gd">Gd</button> <button class="elementos btn9" value="Tb">Tb</button> <button class="elementos btn9" value="Dy">Dy</button> <button class="elementos btn9" value="Ho">Ho</button> <button class="elementos btn9" value="Er">Er</button> <button class="elementos btn9" value="Tm">Tm</button> <button class="elementos btn9" value="Yb">Yb</button> <div></div> <div></div>
+
+                <div></div> <div></div> <button class="elementos btn10" value="Ac">Ac</button> <button class="elementos btn10" value="Th">Th</button> <button class="elementos btn10" value="Pa">Pa</button> <button class="elementos btn10" value="U">U</button> <button class="elementos btn10" value="Np">Np</button> <button class="elementos btn10" value="Pu">Pu</button> <button class="elementos btn10" value="Am">Am</button> <button class="elementos btn10" value="Cm">Cm</button> <button class="elementos btn10" value="Bk">Bk</button> <button class="elementos btn10" value="Cf">Cf</button> <button class="elementos btn10" value="Es">Es</button> <button class="elementos btn10" value="Fm">Fm</button> <button class="elementos btn10" value="Md">Md</button> <button class="elementos btn10" value="No">No</button> <div></div> <div></div>
+
+
+            </div>
+        </div>
+
+
+    </main>
+    
+
+
+    <script src="./js/formulas.js"></script>
+</body>
+</html>

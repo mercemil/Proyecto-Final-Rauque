@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Zilla+Slab+Highlight:wght@400;700&display=swap');
+
+
+.header-contenedor {
+
+    background-color: black;
+    display:flex;
+    align-items: center; 
+    justify-content: center;
+}
+
+
+h1 {
+text-transform: uppercase;
+font-family: "Zilla Slab Highlight", serif;
+font-weight: 700;
+font-style: normal;
+color: #ffffff;
+text-align: center;
+font-size: 80px;
+margin-bottom: 0%;
+padding-left: 2%;
+}
+
+.img_portada {
+   width:20%;
+    height: auto;
+}
+
+
+nav ul {
+   list-style: none; 
+    display: flex;
+    gap: 20px; 
+    justify-content: center;
+    font-family: "Zilla Slab Highlight", serif;
+    font-weight: 700;
+    font-size: 20pt;
+    text-transform: uppercase;
+}
+
+a {
+    color: #ffffff;
+    display: inline-flex;
+    text-decoration: none; 
+}
+
+
+.boton-nav:hover {
+    color: #000000;
+    background-color: #56d213;
+}
+
+#intro {
+font-family: "Zilla Slab Highlight", serif;
+font-weight: 400;
+font-size: 2rem;
+padding-top: 2%;
+padding-left: 10%;
+padding-right: 10%;
+padding-bottom: 2%;
+background-color:#56d213;
+justify-content: center;
+text-align: center;
+}
+
+#inicio{
+    font-family: "Zilla Slab Highlight", serif;
+    text-transform: uppercase;
+    font-weight:600;
+    font-size: 2vw;
+    padding: 1%;
+    border-radius: 15px;
+    background-color:#56d213;
+    color: #000000;
+    border: none;
+    margin-right: 15px;
+}
+
+#inicio:hover{
+    background-color:#fa1982;
+    color: #ffffff;
+}
+
+.oculto{
+    display: none;
+}
+
+#juego {
+    align-items: center;
+    padding: 2%;
+    background-color:#000000 ;
+    justify-content: center;
+    text-align: center;
+}
+
+#enunciado {
+    font-size: 20pt;
+    justify-content: center;
+    text-align: center;
+    background-color: #000000;
+    color: #56d213;
+    padding: 1%;
+}
+
+#completar{
+    background-color: #ffffff;
+    margin: auto;
+    width: 50%;
+    justify-items: center;
+    padding: 2%;
+}
+
+
+#confirmar {
+    margin: 20px;
+    padding: 5px 15px;
+    border-radius: 15px;
+    background-color: #56d213;
+    color: #000000;
+    border: none ;
+    font-size: 2vh;
+}
+
+#confirmar:hover {
+    background-color: #ffffff;
+}
+
+#resultado {
+    border: #56d213 solid 2px;
+    text-align: center;
+    width: 30%;
+    margin: auto;
+    padding: 2%;
+    background-color: #ffffff;
+    color: #000000;
+}
+#puntosvidas{
+    display: inline-flex;
+    color: #ffffff;
+    justify-content: center;
+}
+
+#puntos, #vidas {
+    padding: 2%;
+    margin: 10px;
+}
+
+#reiniciar{
+    margin: 20px;
+    padding: 5px 15px;
+    border-radius: 15px;
+    background-color: #56d213;
+    color: #000000;
+    border: none ;
+    font-size: 2vh;
+}
+
+#reiniciar:hover {
+    background-color: #ffffff;
+}
+
+

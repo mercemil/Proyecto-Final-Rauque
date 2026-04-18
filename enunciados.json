@@ -1,0 +1,162 @@
+[
+  {
+    "consigna": "Poción N°1 (Esencia de Tierra): Para esta fórmula se necesita Berilio, Sodio y Carbono.",
+    "respuestaCorrecta": ["Be", "Na", "C"]
+  },
+  {
+    "consigna": "Poción N°2 (Aliento de Vida): Para esta fórmula se necesita Oxígeno, Hidrógeno y Carbono.",
+    "respuestaCorrecta": ["O", "H", "C"]
+  },
+  {
+    "consigna": "Poción N°3 (Niebla del Olvido): Para esta fórmula se necesita Nitrógeno y Oxígeno.",
+    "respuestaCorrecta": ["N", "O"]
+  },
+  {
+    "consigna": "Poción N°4 (Roca Ardiente): Para esta fórmula se necesita Magnesio, Azufre y Cloro.",
+    "respuestaCorrecta": ["Mg", "S", "Cl"]
+  },
+  {
+    "consigna": "Poción N°5 (Fortaleza de Hierro): Para esta fórmula se necesita Potasio, Calcio, Hierro y Zinc.",
+    "respuestaCorrecta": ["K", "Ca", "Fe", "Zn"]
+  },
+  {
+    "consigna": "Poción N°6 (Lingote Líquido): Para esta fórmula se necesita Oro y Plata.",
+    "respuestaCorrecta": ["Au", "Ag"]
+  },
+  {
+    "consigna": "Poción N°7 (Viento Etéreo): Para esta fórmula se necesita Helio, Neón, Argón y Criptón.",
+    "respuestaCorrecta": ["He", "Ne", "Ar", "Kr"]
+  },
+  {
+    "consigna": "Poción N°8 (Veneno Ácido): Para esta fórmula se necesita Fósforo, Flúor, Bromo y Yodo.",
+    "respuestaCorrecta": ["P", "F", "Br", "I"]
+  },
+  {
+    "consigna": "Poción N°9 (Mezcla del Alquimista): Para esta fórmula se necesita Litio, Boro, Aluminio, Silicio y Cobre.",
+    "respuestaCorrecta": ["Li", "B", "Al", "Si", "Cu"]
+  },
+  {
+    "consigna": "Poción N°10 (Espejo Pesado): Para esta fórmula se necesita Platino, Mercurio y Plomo.",
+    "respuestaCorrecta": ["Pt", "Hg", "Pb"]
+  },
+  {
+    "consigna": "Poción N°11 (Coraza Magnética): Para esta fórmula se necesita Cobalto, Níquel y Manganeso.",
+    "respuestaCorrecta": ["Co", "Ni", "Mn"]
+  },
+  {
+    "consigna": "Poción N°12 (Escama de Titán): Para esta fórmula se necesita Titanio, Vanadio y Cromo.",
+    "respuestaCorrecta": ["Ti", "V", "Cr"]
+  },
+  {
+    "consigna": "Poción N°13 (Susurro Letal): Para esta fórmula se necesita Arsénico, Antimonio y Bismuto.",
+    "respuestaCorrecta": ["As", "Sb", "Bi"]
+  },
+  {
+    "consigna": "Poción N°14 (Ojo de Basilisco): Para esta fórmula se necesita Selenio, Telurio y Polonio.",
+    "respuestaCorrecta": ["Se", "Te", "Po"]
+  },
+  {
+    "consigna": "Poción N°15 (Resplandor Radioactivo): Para esta fórmula se necesita Radio, Uranio, Plutonio y Torio.",
+    "respuestaCorrecta": ["Ra", "U", "Pu", "Th"]
+  },
+  {
+    "consigna": "Poción N°16 (Luz Estelar): Para esta fórmula se necesita Estroncio, Bario y Galio.",
+    "respuestaCorrecta": ["Sr", "Ba", "Ga"]
+  },
+  {
+    "consigna": "Poción N°17 (Aleación Antigua): Para esta fórmula se necesita Estaño, Germanio y Escandio.",
+    "respuestaCorrecta": ["Sn", "Ge", "Sc"]
+  },
+  {
+    "consigna": "Poción N°18 (Nobleza Plateada): Para esta fórmula se necesita Paladio, Rodio y Rutenio.",
+    "respuestaCorrecta": ["Pd", "Rh", "Ru"]
+  },
+  {
+    "consigna": "Poción N°19 (Filo Inquebrantable): Para esta fórmula se necesita Wolframio, Molibdeno y Tantalio.",
+    "respuestaCorrecta": ["W", "Mo", "Ta"]
+  },
+  {
+    "consigna": "Poción N°20 (Ceniza de Fénix): Para esta fórmula se necesita Iridio, Osmio, Renio y Hafnio.",
+    "respuestaCorrecta": ["Ir", "Os", "Re", "Hf"]
+  },
+  {
+    "consigna": "Poción N°21 (Rastro Fantasmal): Para esta fórmula se necesita Circonio, Niobio y Tecnecio.",
+    "respuestaCorrecta": ["Zr", "Nb", "Tc"]
+  },
+  {
+    "consigna": "Poción N°22 (Lágrima de Sirena): Para esta fórmula se necesita Cadmio, Indio y Talio.",
+    "respuestaCorrecta": ["Cd", "In", "Tl"]
+  },
+  {
+    "consigna": "Poción N°23 (Herencia de Dragón): Para esta fórmula se necesita Lantano, Cerio y Praseodimio.",
+    "respuestaCorrecta": ["La", "Ce", "Pr"]
+  },
+  {
+    "consigna": "Poción N°24 (Fuego de Prometeo): Para esta fórmula se necesita Neodimio, Prometio, Samario y Europio.",
+    "respuestaCorrecta": ["Nd", "Pm", "Sm", "Eu"]
+  },
+  {
+    "consigna": "Poción N°25 (Sombra del Bosque): Para esta fórmula se necesita Gadolinio, Terbio y Disprosio.",
+    "respuestaCorrecta": ["Gd", "Tb", "Dy"]
+  },
+  {
+    "consigna": "Poción N°26 (Canto Glacial): Para esta fórmula se necesita Holmio, Erbio, Tulio y Iterbio.",
+    "respuestaCorrecta": ["Ho", "Er", "Tm", "Yb"]
+  },
+  {
+    "consigna": "Poción N°27 (Poder Ancestral): Para esta fórmula se necesita Lutecio, Actinio y Protactinio.",
+    "respuestaCorrecta": ["Lu", "Ac", "Pa"]
+  },
+  {
+    "consigna": "Poción N°28 (Abismo Oscuro): Para esta fórmula se necesita Neptunio, Americio, Curio y Berkelio.",
+    "respuestaCorrecta": ["Np", "Am", "Cm", "Bk"]
+  },
+  {
+    "consigna": "Poción N°29 (Estrella Fugaz): Para esta fórmula se necesita Californio, Einstenio y Fermio.",
+    "respuestaCorrecta": ["Cf", "Es", "Fm"]
+  },
+  {
+    "consigna": "Poción N°30 (Sabiduría del Oráculo): Para esta fórmula se necesita Mendelevio, Nobelio y Laurencio.",
+    "respuestaCorrecta": ["Md", "No", "Lr"]
+  },
+  {
+    "consigna": "Poción N°31 (Forja Subterránea): Para esta fórmula se necesita Rutherfordio, Dubnio y Seaborgio.",
+    "respuestaCorrecta": ["Rf", "Db", "Sg"]
+  },
+  {
+    "consigna": "Poción N°32 (Corazón de Volcán): Para esta fórmula se necesita Bohrio, Hassio y Meitnerio.",
+    "respuestaCorrecta": ["Bh", "Hs", "Mt"]
+  },
+  {
+    "consigna": "Poción N°33 (Pulso Cósmico): Para esta fórmula se necesita Darmstadio, Roentgenio y Copernicio.",
+    "respuestaCorrecta": ["Ds", "Rg", "Cn"]
+  },
+  {
+    "consigna": "Poción N°34 (Eco del Vacío): Para esta fórmula se necesita Nihonio, Flerovio y Moscovio.",
+    "respuestaCorrecta": ["Nh", "Fl", "Mc"]
+  },
+  {
+    "consigna": "Poción N°35 (Susurro Estelar): Para esta fórmula se necesita Livermorio, Teneso y Oganesón.",
+    "respuestaCorrecta": ["Lv", "Ts", "Og"]
+  },
+  {
+    "consigna": "Poción N°36 (Sangre Real): Para esta fórmula se necesita Rubidio, Cesio, Francio y Radio.",
+    "respuestaCorrecta": ["Rb", "Cs", "Fr", "Ra"]
+  },
+  {
+    "consigna": "Poción N°37 (Velo de Invisibilidad): Para esta fórmula se necesita Xenón, Radón y Astato.",
+    "respuestaCorrecta": ["Xe", "Rn", "At"]
+  },
+  {
+    "consigna": "Poción N°38 (Raíz de Golem): Para esta fórmula se necesita Itrio, Gadolinio y Holmio.",
+    "respuestaCorrecta": ["Y", "Gd", "Ho"]
+  },
+  {
+    "consigna": "Poción N°39 (Escudo Elemental): Para esta fórmula se necesita Escandio, Titanio, Vanadio, Cromo y Manganeso.",
+    "respuestaCorrecta": ["Sc", "Ti", "V", "Cr", "Mn"]
+  },
+  {
+    "consigna": "Poción N°40 (Alquimia Final): Para esta fórmula se necesita Hierro, Cobalto, Níquel, Cobre y Zinc.",
+    "respuestaCorrecta": ["Fe", "Co", "Ni", "Cu", "Zn"]
+  }
+]

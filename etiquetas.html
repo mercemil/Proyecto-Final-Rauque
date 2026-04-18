@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel= "stylesheet" href="./css/etiquetas.css">
+    <title>Proyecto final - Rauque</title>
+
+</head>
+<body>
+
+<header>
+    <div class="header-contenedor">
+        <img src="./imagenes/chimu_cient4.png" alt="chimu científico" class="img_portada">
+        <div>
+            <h1>El laboratorio de Chimu</h1>
+            <nav>
+                <ul>
+                    <li> <a href="index.html" class="boton-nav">Inicio</a> </li>
+                    <li> <a href="formulas.html" class="boton-nav">Fórmulas mágicas</a> </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+
+
+    <div id="intro">    
+        <p>
+        Chimu tiene mucho trabajo y no pudo etiquetar bien sus frascos... le ayudás?
+        </p>
+        <p>
+        Tenés que completar la información que falta del elemento que se indica al principio para completar las etiquetas.
+        </p>
+
+        <button id="inicio">A jugar!!</button>
+        <div id="puntaje"></div>
+    </div>
+
+
+    <div id="juego" class="oculto">
+
+        <div id="enunciado"></div>
+
+        <div id="completar">
+            <section>
+                <label for="simboloQuimico">Símbolo Químico:</label>
+                <input type="text" id="simboloQuimico" name="simboloQuimico" required>
+            </section>
+            
+            <section>   
+                <label for="numeroAtomico">Número Atómico:</label>
+                <input type="number" id="numeroAtomico" name="numeroAtomico" required>
+            </section>
+
+            <section>
+                <label for="claseElemento">Selecciona la clase a la que pertenece:</label>
+                <select id="claseElemento">
+                    <option value="gases_nobles">Gases nobles</option>
+                    <option value="halógenos">Halógenos</option>
+                    <option value="no_metales">No metales</option>
+                    <option value="metaloides">Metaloides</option>
+                    <option value="otros_metales">Otros metales</option>
+                    <option value="mt">Metales de transición</option>
+                    <option value="alcalinotérreos">Alcalinotérreos</option>
+                    <option value="alcalinos">Metales alcalinos</option>
+                    <option value="lantánidos">Lantánidos</option>
+                    <option value="actínidos">Actínidos</option>
+                </select>
+            </section>
+            
+        </div>    
+    
+        <button id="confirmar">Confirmar Selección</button>
+
+        <div id="resultado" class="oculto"></div>
+
+        <div id="puntosvidas">
+            <div id="puntos"></div>
+
+            <div id="vidas"></div>
+        </div>
+
+        <button id="reiniciar" class="oculto">Reiniciar</button>
+
+
+    </div>
+
+</main>
+
+<script src="./js/etiquetas.js"></script>
+
+</body>
+</html>
